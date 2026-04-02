@@ -1,0 +1,112 @@
+/* Container styling for the Stopwatch */
+.timer-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    background-color: #0f172a; /* Deep dark slate */
+    border-radius: 2rem;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    max-width: 450px;
+    margin: 2rem auto;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.timer-2 h1 {
+    font-size: 1rem;
+    letter-spacing: 4px;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+/* The Time Display */
+.timer-2 p {
+    font-family: 'Courier New', Courier, monospace; /* Monospaced for steady digits */
+    font-size: 4rem;
+    font-weight: 800;
+    color: #22c55e; /* Neon Green */
+    text-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
+    margin: 1.5rem 0;
+    background: #1e293b;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    border: 2px solid #334155;
+}
+
+/* Button Group Container */
+.timer-2 div {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Common Button Styles */
+.timer-2 button {
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    border: none;
+    font-weight: 700;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Start Button */
+.timer-2 button:nth-child(1) {
+    background-color: #22c55e;
+    color: #052e16;
+}
+
+.timer-2 button:nth-child(1):hover {
+    background-color: #4ade80;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+}
+
+/* Pause Button */
+.timer-2 button:nth-child(2) {
+    background-color: #f59e0b; /* Amber */
+    color: #451a03;
+}
+
+.timer-2 button:nth-child(2):hover {
+    background-color: #fbbf24;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+
+/* Restart Button */
+.timer-2 button:nth-child(3) {
+    background-color: #ef4444; /* Red */
+    color: #ffffff;
+}
+
+.timer-2 button:nth-child(3):hover {
+    background-color: #f87171;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+/* Active Click Effect */
+.timer-2 button:active {
+    transform: translateY(0);
+}
+
+/* Responsive Scaling */
+@media (max-width: 480px) {
+    .timer-2 {
+        padding: 2rem 1rem;
+        margin: 1rem;
+    }
+    
+    .timer-2 p {
+        font-size: 2.5rem;
+        padding: 0.75rem 1rem;
+    }
+}
